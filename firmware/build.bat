@@ -7,7 +7,7 @@ if "%KEIL%"=="" set KEIL=C:\Keil_v5\C51
 set C51INC=%KEIL%\INC
 set C51LIB=%KEIL%\LIB
 rem Lista de modulos a compilar (sin .c). Anade aqui cada archivo nuevo de src\
-set SRCS=main delay
+set SRCS=main delay uart
 
 cd /d "%~dp0"
 if not exist build mkdir build
